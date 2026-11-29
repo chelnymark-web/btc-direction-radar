@@ -3,209 +3,83 @@
   "mode": "news",
   "items": [
     {
+      "source": "The Block",
+      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+      "published": "2026-11-28T22:09+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "published": "2026-11-28T20:33+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "published": "2026-11-28T19:06+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "published": "2026-11-28T16:01+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+      "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+      "published": "2026-11-28T15:16+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "published": "2026-11-28T14:00+00:00"
+    },
+    {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T22:12+00:00"
+      "published": "2026-11-28T13:55+00:00"
     },
     {
       "source": "Cointelegraph",
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T21:15+00:00"
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-28T13:28+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "published": "2026-11-28T13:02+00:00"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-      "link": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T19:23+00:00"
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+      "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-28T10:31+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "published": "2026-11-28T09:32+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+      "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-28T07:43+00:00"
     },
     {
       "source": "The Block",
-      "title": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-      "link": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-      "published": "2026-11-27T18:13+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "link": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T17:37+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T16:48+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
-      "link": "https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554",
-      "published": "2026-11-27T15:00+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "What was Coinbase worth while Nasdaq was closed?",
-      "link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T14:40+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-      "published": "2026-11-27T14:24+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-      "link": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T13:44+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-      "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-      "published": "2026-11-27T13:19+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-      "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T12:39+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
-      "link": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T12:20+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-      "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-      "published": "2026-11-27T12:16+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-      "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-      "published": "2026-11-27T11:45+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "published": "2026-11-27T11:34+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "published": "2026-11-27T11:22+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-      "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T11:14+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "published": "2026-11-27T11:07+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-      "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-      "published": "2026-11-27T10:51+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Bank of Japan official says stablecoins need reserve rules to preserve ‘singleness of money’",
-      "link": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-      "published": "2026-11-27T10:45+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
-      "link": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T10:26+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-      "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-      "published": "2026-11-27T10:00+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-      "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-      "published": "2026-11-27T09:49+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "ESMA to overhaul EU’s MiCA crypto register in 2027",
-      "link": "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T08:04+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-      "published": "2026-11-27T07:51+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Monero suffers biggest single-day slide in over 5 months. Here’s why",
-      "link": "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why",
-      "published": "2026-11-27T07:33+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "New York AG secures $1.37B court judgment against NovaTech founders",
-      "link": "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T07:19+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Japan’s crypto security group taps SEAL to speed up hack response",
-      "link": "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T05:22+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-      "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-      "published": "2026-11-27T05:06+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
-      "link": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T04:47+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-      "link": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-      "published": "2026-11-27T04:45+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-      "link": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-      "published": "2026-11-27T04:29+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation",
-      "link": "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029",
-      "published": "2026-11-27T04:18+00:00"
+      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
+      "published": "2026-11-28T04:11+00:00"
     }
   ],
-  "generated": "2026-11-28T03:46:02+00:00"
+  "generated": "2026-11-29T02:53:22+00:00"
 }
