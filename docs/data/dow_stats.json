@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-30T03:03:40+00:00",
+  "ts": "2026-11-30T03:12:02+00:00",
   "source": "Binance(data-api.binance.vision)",
   "weeks": 57,
   "from": "2025-10-27",
@@ -90,9 +90,9 @@
   },
   "returns": {
     "周一": {
-      "daily": 0.292,
+      "daily": 0.291,
       "overnight": 0.0,
-      "intraday": 0.292
+      "intraday": 0.291
     },
     "周二": {
       "daily": -0.317,

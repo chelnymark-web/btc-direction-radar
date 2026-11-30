@@ -1,28 +1,85 @@
 {
-  "kind": "weekly",
-  "mode": "calendar",
-  "window_days": 7,
+  "kind": "daily",
+  "mode": "news",
   "items": [
     {
-      "date": "2026-12-04",
-      "name": "美国非农就业报告(常规日,以 BLS 官方为准)",
-      "source": "规则"
+      "source": "Cointelegraph",
+      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-30T03:00+00:00"
     },
     {
-      "date": "2026-12-04",
-      "name": "Average Hourly Earnings m/m(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "Cointelegraph",
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-29T23:10+00:00"
     },
     {
-      "date": "2026-12-04",
-      "name": "Non-Farm Employment Change(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "CoinDesk",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "published": "2026-11-29T22:37+00:00"
     },
     {
-      "date": "2026-12-04",
-      "name": "Unemployment Rate(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "CoinDesk",
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "published": "2026-11-29T22:22+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+      "link": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+      "published": "2026-11-29T21:21+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+      "published": "2026-11-29T19:53+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "published": "2026-11-29T18:27+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-29T13:22+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-29T13:18+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "published": "2026-11-29T12:43+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-29T11:30+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-29T10:38+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-29T07:55+00:00"
     }
   ],
-  "generated": "2026-11-30T03:03:41+00:00"
+  "generated": "2026-11-30T03:12:03+00:00"
 }

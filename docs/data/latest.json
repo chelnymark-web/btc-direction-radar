@@ -1,8 +1,8 @@
 {
-  "ts": "2026-11-30T03:03:04+00:00",
-  "price": 60472.12,
-  "funding_rate": 7.7e-05,
-  "perp_basis_pct": -0.024837892238611898,
+  "ts": "2026-11-30T03:11:25+00:00",
+  "price": 60473.48,
+  "funding_rate": 7.78e-05,
+  "perp_basis_pct": -0.041208146116290194,
   "funding_mean_30d": 4.7553333333333324e-05,
   "oi_btc": 598468348.0,
   "oi_change_24h_pct": -7.023006822520113,
@@ -10,19 +10,19 @@
   "global_ls_ratio": 1.7932971353679086,
   "taker_ratio": 0.1307550205115662,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 60402.15,
-  "dvol": 53.53,
-  "skew_25d": 7.049999999999997,
-  "atm_iv_near": 54.72,
+  "deribit_index": 60399.01,
+  "dvol": 53.81,
+  "skew_25d": 7.130000000000003,
+  "atm_iv_near": 54.89,
   "near_expiry_days": 11.2,
-  "atm_iv_next": 49.38,
-  "term_slope": -5.339999999999996,
+  "atm_iv_next": 49.71,
+  "term_slope": -5.18,
   "next_expiry_days": 25.2,
   "flags": {
     "funding_rate": {
       "level": 1,
       "side": "long",
-      "note": "历史百分位 77%"
+      "note": "历史百分位 78%"
     },
     "top_ls_ratio": {
       "level": 2,
@@ -35,14 +35,14 @@
       "note": "历史百分位 75%"
     },
     "perp_basis_pct": {
-      "level": 2,
-      "side": "long",
-      "note": "历史百分位 92%"
+      "level": 0,
+      "side": null,
+      "note": "历史百分位 58%"
     },
     "skew_25d": {
       "level": 1,
       "side": "short",
-      "note": "历史百分位 82%"
+      "note": "历史百分位 83%"
     },
     "dvol": {
       "level": 2,
@@ -50,5 +50,5 @@
       "note": "历史百分位 98%"
     }
   },
-  "bias_score": 8
+  "bias_score": -8
 }
