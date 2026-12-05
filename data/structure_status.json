@@ -1,17 +1,17 @@
 {
-  "ts": "2026-12-04T10:57:44+00:00",
+  "ts": "2026-12-05T03:25:21+00:00",
   "source": "Binance(data-api.binance.vision)",
-  "spot": 51271.1,
-  "bars": 430,
+  "spot": 44270.0,
+  "bars": 431,
   "from": "2025-10-01",
   "ath": {
     "price": 126200,
     "date": "2025-10-06"
   },
   "fractal_n": 5,
-  "dd_from_ath_pct": -59.4,
+  "dd_from_ath_pct": -64.9,
   "macro_trend": "宏观下跌",
-  "rsi_now": 16.4,
+  "rsi_now": 11.9,
   "status": "结构不清晰(震荡,LH/LL 不占优)",
   "struct_dir": 0.0,
   "purity_pct": 50,

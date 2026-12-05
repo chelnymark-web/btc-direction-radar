@@ -1,48 +1,48 @@
 {
-  "ts": "2026-12-04T10:57:09+00:00",
-  "price": 51273.57,
-  "funding_rate": 8.39e-05,
-  "perp_basis_pct": -0.045481521961509036,
-  "funding_mean_30d": 4.298777777777777e-05,
-  "oi_btc": 700213228.0,
-  "oi_change_24h_pct": -2.585535824133781,
-  "top_ls_ratio": 0.4146341463414634,
-  "global_ls_ratio": 2.451079421667657,
-  "taker_ratio": 3.587644911153968,
+  "ts": "2026-12-05T03:24:45+00:00",
+  "price": 44345.88,
+  "funding_rate": 8.64e-05,
+  "perp_basis_pct": -0.03626041472171591,
+  "funding_mean_30d": 4.162999999999999e-05,
+  "oi_btc": 640437282.0,
+  "oi_change_24h_pct": -3.3175409324780447,
+  "top_ls_ratio": 0.3837209302325581,
+  "global_ls_ratio": 1.8476721733533576,
+  "taker_ratio": 1.2452445775022856,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 51177.84,
-  "dvol": 80.24,
-  "skew_25d": 38.230000000000004,
-  "atm_iv_near": 99.42,
-  "near_expiry_days": 6.9,
-  "atm_iv_next": 81.01,
-  "term_slope": -18.409999999999997,
-  "next_expiry_days": 20.9,
+  "deribit_index": 44218.53,
+  "dvol": 99.37,
+  "skew_25d": 31.689999999999984,
+  "atm_iv_near": 124.42,
+  "near_expiry_days": 6.2,
+  "atm_iv_next": 101.36,
+  "term_slope": -23.060000000000002,
+  "next_expiry_days": 20.2,
   "flags": {
     "funding_rate": {
       "level": 1,
       "side": "long",
-      "note": "历史百分位 81%"
+      "note": "历史百分位 82%"
     },
     "top_ls_ratio": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 5%"
+      "note": "历史百分位 2%"
     },
     "global_ls_ratio": {
-      "level": 2,
+      "level": 1,
       "side": "long",
-      "note": "历史百分位 99%"
+      "note": "历史百分位 77%"
     },
     "perp_basis_pct": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 37%"
+      "note": "历史百分位 73%"
     },
     "skew_25d": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 100%"
+      "note": "历史百分位 99%"
     },
     "dvol": {
       "level": 2,
@@ -50,5 +50,5 @@
       "note": "历史百分位 100%"
     }
   },
-  "bias_score": -8
+  "bias_score": -17
 }

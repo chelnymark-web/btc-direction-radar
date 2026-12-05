@@ -1,7 +1,22 @@
 {
-  "ts": "2026-12-04T10:57:43+00:00",
-  "spot": 51273.57,
+  "ts": "2026-12-05T03:25:20+00:00",
+  "spot": 44345.88,
   "bands": [
+    {
+      "lo": 41485,
+      "hi": 41485,
+      "mid": 41485,
+      "members": [
+        "fib 1.272 扩展(下)"
+      ],
+      "sources": [
+        "fib"
+      ],
+      "n_sources": 1,
+      "confluence": false,
+      "side": "下方",
+      "dist_pct": -6.5
+    },
     {
       "lo": 59557,
       "hi": 60000,
@@ -17,7 +32,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 16.6
+      "dist_pct": 34.8
     },
     {
       "lo": 60961,
@@ -32,22 +47,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 18.9
-    },
-    {
-      "lo": 41485,
-      "hi": 41485,
-      "mid": 41485,
-      "members": [
-        "fib 1.272 扩展(下)"
-      ],
-      "sources": [
-        "fib"
-      ],
-      "n_sources": 1,
-      "confluence": false,
-      "side": "下方",
-      "dist_pct": -19.1
+      "dist_pct": 37.5
     },
     {
       "lo": 61951,
@@ -64,7 +64,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 21.6
+      "dist_pct": 40.5
     },
     {
       "lo": 64345,
@@ -79,7 +79,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 25.5
+      "dist_pct": 45.1
     },
     {
       "lo": 65749,
@@ -94,7 +94,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 28.2
+      "dist_pct": 48.3
     },
     {
       "lo": 66739,
@@ -109,7 +109,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 30.2
+      "dist_pct": 50.5
     },
     {
       "lo": 68000,
@@ -124,7 +124,22 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 32.6
+      "dist_pct": 53.3
+    },
+    {
+      "lo": 18495,
+      "hi": 18495,
+      "mid": 18495,
+      "members": [
+        "fib 1.618 扩展(下)"
+      ],
+      "sources": [
+        "fib"
+      ],
+      "n_sources": 1,
+      "confluence": false,
+      "side": "下方",
+      "dist_pct": -58.3
     },
     {
       "lo": 70806,
@@ -139,7 +154,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 38.1
+      "dist_pct": 59.7
     },
     {
       "lo": 73776,
@@ -154,7 +169,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 43.9
+      "dist_pct": 66.4
     },
     {
       "lo": 75017,
@@ -171,22 +186,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 47.0
-    },
-    {
-      "lo": 18495,
-      "hi": 18495,
-      "mid": 18495,
-      "members": [
-        "fib 1.618 扩展(下)"
-      ],
-      "sources": [
-        "fib"
-      ],
-      "n_sources": 1,
-      "confluence": false,
-      "side": "下方",
-      "dist_pct": -63.9
+      "dist_pct": 69.9
     },
     {
       "lo": 84938,
@@ -201,7 +201,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 65.7
+      "dist_pct": 91.5
     },
     {
       "lo": 92778,
@@ -216,7 +216,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 80.9
+      "dist_pct": 109.2
     },
     {
       "lo": 100619,
@@ -231,7 +231,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 96.2
+      "dist_pct": 126.9
     },
     {
       "lo": 110319,
@@ -246,7 +246,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 115.2
+      "dist_pct": 148.8
     },
     {
       "lo": 144072,
@@ -261,7 +261,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 181.0
+      "dist_pct": 224.9
     },
     {
       "lo": 167062,
@@ -276,7 +276,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 225.8
+      "dist_pct": 276.7
     }
   ],
   "confluence_bands": [
@@ -295,7 +295,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 16.6
+      "dist_pct": 34.8
     },
     {
       "lo": 61951,
@@ -312,7 +312,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 21.6
+      "dist_pct": 40.5
     },
     {
       "lo": 75017,
@@ -329,7 +329,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 47.0
+      "dist_pct": 69.9
     }
   ]
 }

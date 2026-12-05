@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-04T10:57:45+00:00",
+  "ts": "2026-12-05T03:25:22+00:00",
   "source": "Binance(data-api.binance.vision)",
   "weeks": 57,
-  "from": "2025-10-31",
-  "to": "2026-12-04",
+  "from": "2025-11-01",
+  "to": "2026-12-05",
   "baseline_pct": 14.3,
   "high_day_share": {
     "周一": 40.4,
@@ -110,14 +110,14 @@
       "intraday": -0.988
     },
     "周五": {
-      "daily": -0.134,
+      "daily": -0.325,
       "overnight": 0.0,
-      "intraday": -0.134
+      "intraday": -0.325
     },
     "周六": {
-      "daily": -0.122,
+      "daily": -0.178,
       "overnight": 0.0,
-      "intraday": -0.122
+      "intraday": -0.178
     },
     "周日": {
       "daily": 0.124,
