@@ -1,85 +1,58 @@
 {
-  "kind": "daily",
-  "mode": "news",
+  "kind": "weekly",
+  "mode": "calendar",
+  "window_days": 7,
   "items": [
     {
-      "source": "The Block",
-      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-      "published": "2026-12-05T21:31+00:00"
+      "date": "2026-12-08",
+      "name": "FOMC 会议第一天",
+      "source": "FOMC"
     },
     {
-      "source": "The Block",
-      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-      "published": "2026-12-05T19:26+00:00"
+      "date": "2026-12-09",
+      "name": "FOMC 利率决议 + SEP/点阵图 + 记者会 *",
+      "source": "FOMC"
     },
     {
-      "source": "CoinDesk",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "published": "2026-12-05T17:56+00:00"
+      "date": "2026-12-09",
+      "name": "Federal Funds Rate(USD·高影响)",
+      "source": "ForexFactory"
     },
     {
-      "source": "The Block",
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-      "published": "2026-12-05T16:46+00:00"
+      "date": "2026-12-09",
+      "name": "FOMC Economic Projections(USD·高影响)",
+      "source": "ForexFactory"
     },
     {
-      "source": "CoinDesk",
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-      "published": "2026-12-05T16:10+00:00"
+      "date": "2026-12-09",
+      "name": "FOMC Statement(USD·高影响)",
+      "source": "ForexFactory"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-05T14:31+00:00"
+      "date": "2026-12-09",
+      "name": "FOMC Press Conference(USD·高影响)",
+      "source": "ForexFactory"
     },
     {
-      "source": "CoinDesk",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-      "published": "2026-12-05T14:28+00:00"
+      "date": "2026-12-10",
+      "name": "Core CPI m/m(USD·高影响)",
+      "source": "ForexFactory"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-05T14:23+00:00"
+      "date": "2026-12-10",
+      "name": "Core CPI y/y(USD·高影响)",
+      "source": "ForexFactory"
     },
     {
-      "source": "CoinDesk",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "published": "2026-12-05T13:00+00:00"
+      "date": "2026-12-10",
+      "name": "CPI m/m(USD·高影响)",
+      "source": "ForexFactory"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-05T10:23+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-      "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-      "published": "2026-12-05T09:00+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-05T07:46+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-      "published": "2026-12-05T04:31+00:00"
+      "date": "2026-12-10",
+      "name": "CPI y/y(USD·高影响)",
+      "source": "ForexFactory"
     }
   ],
-  "generated": "2026-12-06T03:01:48+00:00"
+  "generated": "2026-12-07T02:57:59+00:00"
 }

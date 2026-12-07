@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-06T03:01:45+00:00",
-  "spot": 43650.0,
+  "ts": "2026-12-07T02:57:56+00:00",
+  "spot": 47298.88,
   "bands": [
     {
       "lo": 41485,
@@ -15,7 +15,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "下方",
-      "dist_pct": -5.0
+      "dist_pct": -12.3
     },
     {
       "lo": 59557,
@@ -32,7 +32,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 36.9
+      "dist_pct": 26.4
     },
     {
       "lo": 60961,
@@ -47,7 +47,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 39.7
+      "dist_pct": 28.9
     },
     {
       "lo": 61951,
@@ -64,7 +64,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 42.8
+      "dist_pct": 31.8
     },
     {
       "lo": 64345,
@@ -79,7 +79,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 47.4
+      "dist_pct": 36.0
     },
     {
       "lo": 65749,
@@ -94,7 +94,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 50.6
+      "dist_pct": 39.0
     },
     {
       "lo": 66739,
@@ -109,7 +109,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 52.9
+      "dist_pct": 41.1
     },
     {
       "lo": 68000,
@@ -124,22 +124,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 55.8
-    },
-    {
-      "lo": 18495,
-      "hi": 18495,
-      "mid": 18495,
-      "members": [
-        "fib 1.618 扩展(下)"
-      ],
-      "sources": [
-        "fib"
-      ],
-      "n_sources": 1,
-      "confluence": false,
-      "side": "下方",
-      "dist_pct": -57.6
+      "dist_pct": 43.8
     },
     {
       "lo": 70806,
@@ -154,7 +139,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 62.2
+      "dist_pct": 49.7
     },
     {
       "lo": 73776,
@@ -169,7 +154,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 69.0
+      "dist_pct": 56.0
     },
     {
       "lo": 75017,
@@ -186,7 +171,22 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 72.6
+      "dist_pct": 59.3
+    },
+    {
+      "lo": 18495,
+      "hi": 18495,
+      "mid": 18495,
+      "members": [
+        "fib 1.618 扩展(下)"
+      ],
+      "sources": [
+        "fib"
+      ],
+      "n_sources": 1,
+      "confluence": false,
+      "side": "下方",
+      "dist_pct": -60.9
     },
     {
       "lo": 84938,
@@ -201,7 +201,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 94.6
+      "dist_pct": 79.6
     },
     {
       "lo": 92778,
@@ -216,7 +216,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 112.5
+      "dist_pct": 96.2
     },
     {
       "lo": 100619,
@@ -231,7 +231,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 130.5
+      "dist_pct": 112.7
     },
     {
       "lo": 110319,
@@ -246,7 +246,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 152.7
+      "dist_pct": 133.2
     },
     {
       "lo": 144072,
@@ -261,7 +261,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 230.1
+      "dist_pct": 204.6
     },
     {
       "lo": 167062,
@@ -276,7 +276,7 @@
       "n_sources": 1,
       "confluence": false,
       "side": "上方",
-      "dist_pct": 282.7
+      "dist_pct": 253.2
     }
   ],
   "confluence_bands": [
@@ -295,7 +295,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 36.9
+      "dist_pct": 26.4
     },
     {
       "lo": 61951,
@@ -312,7 +312,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 42.8
+      "dist_pct": 31.8
     },
     {
       "lo": 75017,
@@ -329,7 +329,7 @@
       "n_sources": 2,
       "confluence": true,
       "side": "上方",
-      "dist_pct": 72.6
+      "dist_pct": 59.3
     }
   ]
 }
