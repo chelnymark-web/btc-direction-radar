@@ -1,58 +1,91 @@
 {
-  "kind": "weekly",
-  "mode": "calendar",
-  "window_days": 7,
+  "kind": "daily",
+  "mode": "news",
   "items": [
     {
-      "date": "2026-12-08",
-      "name": "FOMC 会议第一天",
-      "source": "FOMC"
+      "source": "Cointelegraph",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-07T00:57+00:00"
     },
     {
-      "date": "2026-12-09",
-      "name": "FOMC 利率决议 + SEP/点阵图 + 记者会 *",
-      "source": "FOMC"
+      "source": "Cointelegraph",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-06T23:49+00:00"
     },
     {
-      "date": "2026-12-09",
-      "name": "Federal Funds Rate(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "Cointelegraph",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-06T23:18+00:00"
     },
     {
-      "date": "2026-12-09",
-      "name": "FOMC Economic Projections(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "The Block",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "published": "2026-12-06T22:39+00:00"
     },
     {
-      "date": "2026-12-09",
-      "name": "FOMC Statement(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "The Block",
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "published": "2026-12-06T21:53+00:00"
     },
     {
-      "date": "2026-12-09",
-      "name": "FOMC Press Conference(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "The Block",
+      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+      "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "published": "2026-12-06T20:13+00:00"
     },
     {
-      "date": "2026-12-10",
-      "name": "Core CPI m/m(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "CoinDesk",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "published": "2026-12-06T19:30+00:00"
     },
     {
-      "date": "2026-12-10",
-      "name": "Core CPI y/y(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "The Block",
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "published": "2026-12-06T17:14+00:00"
     },
     {
-      "date": "2026-12-10",
-      "name": "CPI m/m(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "CoinDesk",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "published": "2026-12-06T16:31+00:00"
     },
     {
-      "date": "2026-12-10",
-      "name": "CPI y/y(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-06T14:20+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-06T14:08+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-06T14:00+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-06T10:40+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-06T07:40+00:00"
     }
   ],
-  "generated": "2026-12-07T02:57:59+00:00"
+  "generated": "2026-12-07T03:04:21+00:00"
 }
