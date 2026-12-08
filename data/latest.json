@@ -1,54 +1,54 @@
 {
-  "ts": "2026-12-07T03:03:44+00:00",
-  "price": 47329.75,
-  "funding_rate": 6.73e-05,
-  "perp_basis_pct": -0.051658840369951435,
-  "funding_mean_30d": 3.695555555555555e-05,
-  "oi_btc": 616935598.0,
-  "oi_change_24h_pct": -5.6560288653077535,
-  "top_ls_ratio": 0.4457831325301205,
-  "global_ls_ratio": 1.3097945060377092,
-  "taker_ratio": 0.5213005086015711,
+  "ts": "2026-12-08T07:27:04+00:00",
+  "price": 47418.49,
+  "funding_rate": -7.7e-06,
+  "perp_basis_pct": -0.05122474376556671,
+  "funding_mean_30d": 3.411888888888889e-05,
+  "oi_btc": 679370506.0,
+  "oi_change_24h_pct": 2.5715347183151045,
+  "top_ls_ratio": 0.3695652173913043,
+  "global_ls_ratio": 1.26495005837333,
+  "taker_ratio": 0.1293317345037972,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 47277.79,
-  "dvol": 82.44,
-  "skew_25d": 12.950000000000003,
-  "atm_iv_near": 94.56,
-  "near_expiry_days": 11.2,
-  "atm_iv_next": 76.11,
-  "term_slope": -18.450000000000003,
-  "next_expiry_days": 53.2,
+  "deribit_index": 47385.76,
+  "dvol": 76.71,
+  "skew_25d": 17.97,
+  "atm_iv_near": 81.42,
+  "near_expiry_days": 10.0,
+  "atm_iv_next": 69.34,
+  "term_slope": -12.079999999999998,
+  "next_expiry_days": 52.0,
   "flags": {
     "funding_rate": {
-      "level": 0,
-      "side": null,
-      "note": "历史百分位 69%"
+      "level": 1,
+      "side": "short",
+      "note": "历史百分位 12%"
     },
     "top_ls_ratio": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 9%"
+      "note": "历史百分位 2%"
     },
     "global_ls_ratio": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 43%"
+      "note": "历史百分位 38%"
     },
     "perp_basis_pct": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 8%"
+      "note": "历史百分位 9%"
     },
     "skew_25d": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 94%"
+      "note": "历史百分位 97%"
     },
     "dvol": {
       "level": 2,
       "side": null,
-      "note": "历史百分位 98%"
+      "note": "历史百分位 97%"
     }
   },
-  "bias_score": -50
+  "bias_score": -58
 }
