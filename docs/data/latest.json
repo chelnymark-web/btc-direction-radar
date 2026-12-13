@@ -1,43 +1,43 @@
 {
-  "ts": "2026-12-12T11:43:54+00:00",
-  "price": 47686.24,
-  "funding_rate": 5.66e-05,
-  "perp_basis_pct": -0.037096655135726894,
-  "funding_mean_30d": 2.6450000000000003e-05,
-  "oi_btc": 694818722.0,
-  "oi_change_24h_pct": -3.399346033418894,
-  "top_ls_ratio": 0.3225806451612903,
-  "global_ls_ratio": 1.460316308763784,
-  "taker_ratio": 3.0187562596740416,
+  "ts": "2026-12-13T09:28:27+00:00",
+  "price": 48283.14,
+  "funding_rate": 8.91e-05,
+  "perp_basis_pct": -0.03889556478720903,
+  "funding_mean_30d": 2.5419999999999994e-05,
+  "oi_btc": 722302592.0,
+  "oi_change_24h_pct": 4.31279629175882,
+  "top_ls_ratio": 0.4022988505747126,
+  "global_ls_ratio": 1.1946582769931053,
+  "taker_ratio": 0.8219667622659291,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 47661.83,
-  "dvol": 68.06,
-  "skew_25d": 11.799999999999997,
-  "atm_iv_near": 61.38,
-  "near_expiry_days": 5.8,
-  "atm_iv_next": 61.25,
-  "term_slope": -0.13000000000000256,
-  "next_expiry_days": 19.8,
+  "deribit_index": 48258.72,
+  "dvol": 66.65,
+  "skew_25d": 11.920000000000002,
+  "atm_iv_near": 62.34,
+  "near_expiry_days": 11.9,
+  "atm_iv_next": 60.91,
+  "term_slope": -1.4300000000000068,
+  "next_expiry_days": 46.9,
   "flags": {
     "funding_rate": {
-      "level": 0,
-      "side": null,
-      "note": "历史百分位 64%"
+      "level": 1,
+      "side": "long",
+      "note": "历史百分位 84%"
     },
     "top_ls_ratio": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 1%"
+      "note": "历史百分位 5%"
     },
     "global_ls_ratio": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 54%"
+      "note": "历史百分位 34%"
     },
     "perp_basis_pct": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 72%"
+      "note": "历史百分位 68%"
     },
     "skew_25d": {
       "level": 2,
@@ -50,5 +50,5 @@
       "note": "历史百分位 95%"
     }
   },
-  "bias_score": -33
+  "bias_score": -25
 }

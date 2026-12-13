@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-12T11:44:31+00:00",
+  "ts": "2026-12-13T09:29:04+00:00",
   "source": "Binance(data-api.binance.vision)",
   "weeks": 57,
-  "from": "2025-11-08",
-  "to": "2026-12-12",
+  "from": "2025-11-09",
+  "to": "2026-12-13",
   "baseline_pct": 14.3,
   "high_day_share": {
     "周一": 38.6,
@@ -115,14 +115,14 @@
       "intraday": -0.358
     },
     "周六": {
-      "daily": -0.179,
+      "daily": -0.181,
       "overnight": 0.0,
-      "intraday": -0.179
+      "intraday": -0.181
     },
     "周日": {
-      "daily": 0.254,
+      "daily": 0.237,
       "overnight": -0.0,
-      "intraday": 0.254
+      "intraday": 0.237
     }
   },
   "observation_check": "用户观察「周一高(38.6%)+周三低(10.5%)」:数据有一定呼应,但仍弱,勿重仓依赖。",
