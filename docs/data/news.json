@@ -3,137 +3,281 @@
   "mode": "news",
   "items": [
     {
+      "source": "The Block",
+      "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+      "published": "2026-12-15T15:10+00:00"
+    },
+    {
       "source": "CoinDesk",
-      "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-      "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
-      "published": "2026-12-14T09:14+00:00"
+      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "published": "2026-12-15T14:55+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Treasury's financial surveillance dragnet just hit a wall",
+      "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "published": "2026-12-15T14:00+00:00"
     },
     {
       "source": "The Block",
-      "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
-      "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
-      "published": "2026-12-14T08:18+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-14T08:13+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-      "published": "2026-12-14T07:54+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-14T07:36+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
-      "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-      "published": "2026-12-14T07:26+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-      "published": "2026-12-14T06:29+00:00"
+      "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+      "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+      "published": "2026-12-15T13:59+00:00"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-14T05:54+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-      "published": "2026-12-14T05:16+00:00"
+      "published": "2026-12-15T13:46+00:00"
     },
     {
       "source": "The Block",
-      "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
-      "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
-      "published": "2026-12-14T04:34+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-14T02:25+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-14T00:02+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-13T23:16+00:00"
+      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+      "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+      "published": "2026-12-15T13:35+00:00"
     },
     {
       "source": "The Block",
-      "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
-      "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
-      "published": "2026-12-13T19:49+00:00"
+      "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+      "link": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+      "published": "2026-12-15T13:31+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+      "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T13:30+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+      "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T13:17+00:00"
     },
     {
       "source": "CoinDesk",
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "published": "2026-12-13T19:30+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "published": "2026-12-13T17:56+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "published": "2026-12-13T17:32+00:00"
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "published": "2026-12-15T13:03+00:00"
     },
     {
       "source": "The Block",
-      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
-      "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-      "published": "2026-12-13T17:01+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "published": "2026-12-13T15:31+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "published": "2026-12-13T15:29+00:00"
+      "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+      "link": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+      "published": "2026-12-15T13:00+00:00"
     },
     {
       "source": "Cointelegraph",
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-13T12:15+00:00"
+      "title": "Ledger traces private key vulnerability to operating system bug",
+      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T12:49+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+      "published": "2026-12-15T12:15+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+      "link": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+      "published": "2026-12-15T12:03+00:00"
     },
     {
       "source": "Cointelegraph",
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-13T10:11+00:00"
+      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T11:39+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+      "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T11:30+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+      "published": "2026-12-15T11:05+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T10:57+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin trading near $45,000, recovering from overnight plunge",
+      "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "published": "2026-12-15T10:46+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+      "link": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+      "published": "2026-12-15T10:21+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+      "link": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+      "published": "2026-12-15T10:18+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T09:48+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+      "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+      "published": "2026-12-15T08:38+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+      "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+      "published": "2026-12-15T07:53+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T07:49+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+      "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+      "published": "2026-12-15T07:20+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T05:38+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+      "published": "2026-12-15T05:11+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "published": "2026-12-15T04:42+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-15T01:43+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+      "published": "2026-12-14T23:59+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T23:39+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "published": "2026-12-14T23:13+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T22:29+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T21:51+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T21:27+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+      "published": "2026-12-14T20:32+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+      "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T20:08+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+      "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T18:18+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "published": "2026-12-14T18:00+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+      "published": "2026-12-14T17:40+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+      "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-14T17:27+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
+      "published": "2026-12-14T17:01+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+      "link": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+      "published": "2026-12-14T16:45+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "In the age of AI, cryptography cannot stand still",
+      "link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+      "published": "2026-12-14T16:33+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+      "published": "2026-12-14T16:06+00:00"
     }
   ],
-  "generated": "2026-12-14T09:53:29+00:00"
+  "generated": "2026-12-15T15:57:00+00:00"
 }

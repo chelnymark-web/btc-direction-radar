@@ -1,60 +1,60 @@
 {
-  "ts": "2026-12-14T09:53:26+00:00",
+  "ts": "2026-12-15T15:56:56+00:00",
   "components": {
     "ndx": {
       "name": "纳指100",
       "symbol": "^NDX",
-      "value": 26312.85,
-      "dod_pct": 1.28,
-      "w5_pct": -2.17,
-      "level": 1,
-      "direction": 1,
+      "value": 25958.83,
+      "dod_pct": 0.03,
+      "w5_pct": -2.74,
+      "level": 0,
+      "direction": 0,
       "weight": 0.38,
-      "note": "↑+1.28%(5日 -2.2%)|科技股=BTC 最强领先;涨=风险偏好回暖(对 BTC 偏多),跌=天花板压低(放大杀跌) → 偏多 BTC"
+      "note": "↑+0.03%(5日 -2.7%)|科技股=BTC 最强领先;涨=风险偏好回暖(对 BTC 偏多),跌=天花板压低(放大杀跌) (变动温和,近中性)"
     },
     "gspc": {
       "name": "标普500",
       "symbol": "^GSPC",
-      "value": 7066.17,
-      "dod_pct": 0.28,
-      "w5_pct": -3.16,
+      "value": 6950.73,
+      "dod_pct": -0.48,
+      "w5_pct": -4.22,
       "level": 0,
       "direction": 0,
       "weight": 0.12,
-      "note": "↑+0.28%(5日 -3.2%)|美股大盘风险情绪;与纳指同向,作佐证。涨=risk-on(对 BTC 偏多),跌=risk-off (变动温和,近中性)"
+      "note": "↓-0.48%(5日 -4.2%)|美股大盘风险情绪;与纳指同向,作佐证。涨=risk-on(对 BTC 偏多),跌=risk-off (变动温和,近中性)"
     },
     "dxy": {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": 105.71,
-      "dod_pct": 0.19,
-      "w5_pct": 1.02,
+      "value": 105.94,
+      "dod_pct": 0.02,
+      "w5_pct": 1.15,
       "level": 0,
       "direction": 0,
       "weight": 0.25,
-      "note": "↑+0.19%(5日 +1.0%)|上破 100 关口;美元强=全球流动性紧(对 BTC 偏空),弱=放水(偏多) (变动温和,近中性)"
+      "note": "↑+0.02%(5日 +1.1%)|上破 100 关口;美元强=全球流动性紧(对 BTC 偏空),弱=放水(偏多) (变动温和,近中性)"
     },
     "vix": {
       "name": "VIX恐慌",
       "symbol": "^VIX",
-      "value": 22.87,
-      "dod_pct": -1.63,
-      "w5_pct": -1.68,
+      "value": 25.06,
+      "dod_pct": 1.83,
+      "w5_pct": 14.8,
       "level": 0,
       "direction": 0,
       "weight": 0.15,
-      "note": "↓-1.63%(5日 -1.7%)|现 22.9(20-25 警戒);急升=避险抛售(对 BTC 偏空) (变动温和,近中性)"
+      "note": "↑+1.83%(5日 +14.8%)|现 25.1(≥25 risk-off);急升=避险抛售(对 BTC 偏空) (变动温和,近中性)"
     },
     "oil": {
       "name": "WTI原油",
       "symbol": "CL=F",
-      "value": 78.12,
-      "dod_pct": 1.19,
-      "w5_pct": -4.25,
+      "value": 76.12,
+      "dod_pct": -1.81,
+      "w5_pct": -7.5,
       "level": 0,
       "direction": 0,
       "weight": 0.1,
-      "note": "↑+1.19%(5日 -4.3%)|急升=通胀火星+强化鹰派/滞胀(对 BTC 偏空);急跌=需求忧虑但缓解通胀压力 (变动温和,近中性)"
+      "note": "↓-1.81%(5日 -7.5%)|急升=通胀火星+强化鹰派/滞胀(对 BTC 偏空);急跌=需求忧虑但缓解通胀压力 (变动温和,近中性)"
     }
   },
   "indices": [
@@ -62,25 +62,25 @@
       "key": "dji",
       "name": "道指",
       "symbol": "^DJI",
-      "value": 48993.88,
-      "dod_pct": -0.31,
-      "w5_pct": -3.5
+      "value": 48037.01,
+      "dod_pct": -0.95,
+      "w5_pct": -5.3
     },
     {
       "key": "hsi",
       "name": "恒生",
       "symbol": "^HSI",
-      "value": 22332.37,
-      "dod_pct": 0.47,
-      "w5_pct": -0.1
+      "value": 22126.36,
+      "dod_pct": -0.92,
+      "w5_pct": -1.9
     },
     {
       "key": "sse",
       "name": "上证综指",
       "symbol": "000001.SS",
-      "value": 3632.58,
-      "dod_pct": 0.1,
-      "w5_pct": 0.9
+      "value": 3627.56,
+      "dod_pct": -0.14,
+      "w5_pct": -0.3
     },
     {
       "key": "n225",
@@ -94,17 +94,17 @@
       "key": "dax",
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": 25428.01,
-      "dod_pct": 0.44,
-      "w5_pct": -1.4
+      "value": 25133.26,
+      "dod_pct": -0.89,
+      "w5_pct": -2.4
     },
     {
       "key": "sx5e",
       "name": "欧洲50",
       "symbol": "^STOXX50E",
-      "value": 6102.66,
-      "dod_pct": 0.45,
-      "w5_pct": -1.4
+      "value": 6010.46,
+      "dod_pct": -1.06,
+      "w5_pct": -2.6
     }
   ],
   "stock_top": {
@@ -112,48 +112,48 @@
       "ndx": {
         "name": "纳指100",
         "symbol": "^NDX",
-        "value": 26312.85,
-        "dd_from_high_pct": -15.7,
-        "vs_ma50_pct": -7.0,
-        "vs_ma200_pct": -6.7,
+        "value": 25958.83,
+        "dd_from_high_pct": -16.9,
+        "vs_ma50_pct": -7.6,
+        "vs_ma200_pct": -8.0,
         "above_ma200": false,
         "above_ma50": false,
-        "ma_struct": "多头排列(50>200)",
-        "m1_pct": -7.3,
-        "m3_pct": -9.6,
-        "risk_score": 65,
+        "ma_struct": "空头排列(50<200)",
+        "m1_pct": -7.1,
+        "m3_pct": -10.9,
+        "risk_score": 85,
         "status": "趋势破位"
       },
       "gspc": {
         "name": "标普500",
         "symbol": "^GSPC",
-        "value": 7066.17,
-        "dd_from_high_pct": -9.6,
-        "vs_ma50_pct": -5.9,
-        "vs_ma200_pct": -4.2,
+        "value": 6950.73,
+        "dd_from_high_pct": -11.1,
+        "vs_ma50_pct": -7.1,
+        "vs_ma200_pct": -5.8,
         "above_ma200": false,
         "above_ma50": false,
         "ma_struct": "多头排列(50>200)",
-        "m1_pct": -7.3,
-        "m3_pct": -6.9,
+        "m1_pct": -8.1,
+        "m3_pct": -8.8,
         "risk_score": 65,
         "status": "趋势破位"
       }
     },
-    "vix": 22.87,
-    "risk_score": 65,
+    "vix": 25.06,
+    "risk_score": 92,
     "verdict": "趋势已破位:多个均线/动能转空,顶部大概率已现或正在确认,优先防守。"
   },
   "gold": {
     "name": "黄金",
     "symbol": "GC=F",
-    "value": 3714.5,
-    "dod_pct": -0.78,
-    "falling": true,
-    "note": "↓-0.78%;只在与 BTC 同向下跌时读作恐慌最深处(去货币化/流动性危机)"
+    "value": 3714.7,
+    "dod_pct": 0.68,
+    "falling": false,
+    "note": "↑+0.68%;只在与 BTC 同向下跌时读作恐慌最深处(去货币化/流动性危机)"
   },
   "coverage": "5/5",
-  "macro_dir": 0.19,
-  "macro_bias": 19,
+  "macro_dir": 0.0,
+  "macro_bias": 0,
   "panic_extreme": false
 }

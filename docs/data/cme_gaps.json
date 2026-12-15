@@ -1,24 +1,24 @@
 {
-  "ts": "2026-12-14T09:53:27+00:00",
+  "ts": "2026-12-15T15:56:57+00:00",
   "source": "Yahoo BTC=F(CME 连续期货)",
-  "spot": 46837.6,
+  "spot": 45184.3,
   "history_from": "2017-12-18",
-  "history_bars": 2262,
+  "history_bars": 2263,
   "total_gaps": 484,
   "unfilled_count": 15,
   "gaps": [
     {
       "date": "2026-12-11",
       "open_date": "2026-12-14",
-      "low": 46585.0,
-      "high": 47005.0,
-      "mid": 46795.0,
-      "direction": "向上跳空",
-      "touched": true,
+      "low": 46400.0,
+      "high": 46585.0,
+      "mid": 46492.5,
+      "direction": "向下跳空",
+      "touched": false,
       "filled": false,
-      "partial": true,
-      "dist_pct": -0.1,
-      "side": "下方"
+      "partial": false,
+      "dist_pct": 2.9,
+      "side": "上方"
     },
     {
       "date": "2024-01-26",
@@ -30,7 +30,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -10.8,
+      "dist_pct": -7.6,
       "side": "下方"
     },
     {
@@ -43,7 +43,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -26.6,
+      "dist_pct": -23.9,
       "side": "下方"
     },
     {
@@ -56,7 +56,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -36.4,
+      "dist_pct": -34.1,
       "side": "下方"
     },
     {
@@ -69,7 +69,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -42.2,
+      "dist_pct": -40.1,
       "side": "下方"
     },
     {
@@ -82,7 +82,7 @@
       "touched": false,
       "filled": false,
       "partial": false,
-      "dist_pct": 43.5,
+      "dist_pct": 48.7,
       "side": "上方"
     },
     {
@@ -95,21 +95,8 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -56.0,
+      "dist_pct": -54.4,
       "side": "下方"
-    },
-    {
-      "date": "2026-11-06",
-      "open_date": "2026-11-09",
-      "low": 75175.0,
-      "high": 75955.0,
-      "mid": 75565.0,
-      "direction": "向下跳空",
-      "touched": true,
-      "filled": false,
-      "partial": true,
-      "dist_pct": 61.3,
-      "side": "上方"
     },
     {
       "date": "2023-01-06",
@@ -121,7 +108,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -63.8,
+      "dist_pct": -62.5,
       "side": "下方"
     },
     {
@@ -134,8 +121,21 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -64.6,
+      "dist_pct": -63.3,
       "side": "下方"
+    },
+    {
+      "date": "2026-11-06",
+      "open_date": "2026-11-09",
+      "low": 75175.0,
+      "high": 75955.0,
+      "mid": 75565.0,
+      "direction": "向下跳空",
+      "touched": true,
+      "filled": false,
+      "partial": true,
+      "dist_pct": 67.2,
+      "side": "上方"
     },
     {
       "date": "2020-10-16",
@@ -147,7 +147,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -75.6,
+      "dist_pct": -74.7,
       "side": "下方"
     },
     {
@@ -160,7 +160,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -76.0,
+      "dist_pct": -75.1,
       "side": "下方"
     },
     {
@@ -173,7 +173,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": -77.3,
+      "dist_pct": -76.5,
       "side": "下方"
     },
     {
@@ -186,7 +186,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": 103.9,
+      "dist_pct": 111.4,
       "side": "上方"
     },
     {
@@ -199,7 +199,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": 148.5,
+      "dist_pct": 157.5,
       "side": "上方"
     }
   ]
