@@ -1,54 +1,54 @@
 {
-  "ts": "2026-12-18T01:16:40+00:00",
-  "price": 45315.46,
-  "funding_rate": 1.37e-05,
-  "perp_basis_pct": -0.050644967523218544,
-  "funding_mean_30d": 2.9902222222222207e-05,
-  "oi_btc": 778180348.0,
-  "oi_change_24h_pct": -3.717009031703781,
-  "top_ls_ratio": 0.3977272727272727,
-  "global_ls_ratio": 1.4103673469387754,
-  "taker_ratio": 2.56667052704723,
+  "ts": "2026-12-19T01:03:12+00:00",
+  "price": 46292.68,
+  "funding_rate": 3.33e-05,
+  "perp_basis_pct": -0.043160171327309635,
+  "funding_mean_30d": 3.0875555555555544e-05,
+  "oi_btc": 754873784.0,
+  "oi_change_24h_pct": -1.666651946764392,
+  "top_ls_ratio": 0.4090909090909091,
+  "global_ls_ratio": 1.508622206581031,
+  "taker_ratio": 0.7580658268996343,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 45236.88,
-  "dvol": 66.98,
-  "skew_25d": 15.439999999999998,
-  "atm_iv_near": 67.26,
-  "near_expiry_days": 7.3,
-  "atm_iv_next": 66.14,
-  "term_slope": -1.1200000000000045,
-  "next_expiry_days": 21.3,
+  "deribit_index": 46256.5,
+  "dvol": 65.49,
+  "skew_25d": 9.840000000000003,
+  "atm_iv_near": 61.45,
+  "near_expiry_days": 6.3,
+  "atm_iv_next": 62.47,
+  "term_slope": 1.019999999999996,
+  "next_expiry_days": 20.3,
   "flags": {
     "funding_rate": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 25%"
+      "note": "历史百分位 44%"
     },
     "top_ls_ratio": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 8%"
+      "note": "历史百分位 9%"
     },
     "global_ls_ratio": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 50%"
+      "note": "历史百分位 56%"
     },
     "perp_basis_pct": {
-      "level": 1,
-      "side": "short",
-      "note": "历史百分位 11%"
+      "level": 0,
+      "side": null,
+      "note": "历史百分位 45%"
     },
     "skew_25d": {
-      "level": 2,
+      "level": 1,
       "side": "short",
-      "note": "历史百分位 93%"
+      "note": "历史百分位 85%"
     },
     "dvol": {
       "level": 2,
       "side": null,
-      "note": "历史百分位 92%"
+      "note": "历史百分位 91%"
     }
   },
-  "bias_score": -42
+  "bias_score": -25
 }
