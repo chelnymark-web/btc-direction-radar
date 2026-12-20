@@ -3,221 +3,47 @@
   "mode": "news",
   "items": [
     {
-      "source": "CoinDesk",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "published": "2026-12-18T23:42+00:00"
+      "source": "The Block",
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "published": "2026-12-19T23:08+00:00"
     },
     {
       "source": "The Block",
-      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-      "published": "2026-12-18T22:09+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T22:05+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T21:58+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T21:31+00:00"
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "published": "2026-12-19T21:47+00:00"
     },
     {
       "source": "The Block",
-      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-      "published": "2026-12-18T21:16+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T21:09+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T20:49+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
-      "published": "2026-12-18T20:48+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T20:42+00:00"
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "published": "2026-12-19T18:32+00:00"
     },
     {
       "source": "CoinDesk",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "published": "2026-12-18T19:09+00:00"
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published": "2026-12-19T15:00+00:00"
     },
     {
       "source": "CoinDesk",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "published": "2026-12-18T19:02+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-      "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-      "published": "2026-12-18T18:06+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T17:40+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-      "published": "2026-12-18T16:53+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T14:35+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
-      "published": "2026-12-18T14:00+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-      "published": "2026-12-18T14:00+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T13:51+00:00"
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published": "2026-12-19T13:00+00:00"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "published": "2026-12-18T12:22+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T12:00+00:00"
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published": "2026-12-19T12:39+00:00"
     },
     {
       "source": "The Block",
-      "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
-      "published": "2026-12-18T11:17+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T11:03+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-      "published": "2026-12-18T10:42+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "published": "2026-12-18T10:37+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T09:54+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-      "published": "2026-12-18T09:19+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "published": "2026-12-18T07:52+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T07:24+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-      "published": "2026-12-18T06:12+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-      "published": "2026-12-18T05:40+00:00"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "published": "2026-12-18T05:30+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-      "published": "2026-12-18T04:44+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T04:43+00:00"
-    },
-    {
-      "source": "The Block",
-      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-      "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
-      "published": "2026-12-18T02:36+00:00"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-18T01:45+00:00"
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "published": "2026-12-19T05:30+00:00"
     }
   ],
-  "generated": "2026-12-19T01:03:48+00:00"
+  "generated": "2026-12-20T00:34:22+00:00"
 }
