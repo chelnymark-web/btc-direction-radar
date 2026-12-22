@@ -1,54 +1,54 @@
 {
-  "ts": "2026-12-21T00:57:48+00:00",
-  "price": 45993.36,
-  "funding_rate": 3.84e-05,
-  "perp_basis_pct": -0.04844177507361679,
-  "funding_mean_30d": 3.3989999999999985e-05,
-  "oi_btc": 716192848.0,
-  "oi_change_24h_pct": -5.167310091663079,
-  "top_ls_ratio": 0.4302325581395349,
-  "global_ls_ratio": 1.501421066230299,
-  "taker_ratio": 0.2800492466436067,
+  "ts": "2026-12-22T03:05:29+00:00",
+  "price": 45559.52,
+  "funding_rate": 2.6e-06,
+  "perp_basis_pct": -0.0257245906014679,
+  "funding_mean_30d": 3.3837777777777765e-05,
+  "oi_btc": 803566736.0,
+  "oi_change_24h_pct": 10.410968201459784,
+  "top_ls_ratio": 0.4880952380952381,
+  "global_ls_ratio": 1.8199365908243192,
+  "taker_ratio": 0.0,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 45944.04,
-  "dvol": 70.25,
-  "skew_25d": 8.579999999999998,
-  "atm_iv_near": 68.87,
-  "near_expiry_days": 11.3,
-  "atm_iv_next": 67.83,
-  "term_slope": -1.0400000000000063,
-  "next_expiry_days": 39.3,
+  "deribit_index": 45517.98,
+  "dvol": 65.21,
+  "skew_25d": 9.919999999999995,
+  "atm_iv_near": 60.86,
+  "near_expiry_days": 10.2,
+  "atm_iv_next": 61.59,
+  "term_slope": 0.730000000000004,
+  "next_expiry_days": 38.2,
   "flags": {
     "funding_rate": {
-      "level": 0,
-      "side": null,
-      "note": "历史百分位 50%"
+      "level": 1,
+      "side": "short",
+      "note": "历史百分位 18%"
     },
     "top_ls_ratio": {
       "level": 1,
       "side": "short",
-      "note": "历史百分位 13%"
+      "note": "历史百分位 22%"
     },
     "global_ls_ratio": {
-      "level": 0,
-      "side": null,
-      "note": "历史百分位 56%"
+      "level": 1,
+      "side": "long",
+      "note": "历史百分位 77%"
     },
     "perp_basis_pct": {
       "level": 1,
-      "side": "short",
-      "note": "历史百分位 20%"
+      "side": "long",
+      "note": "历史百分位 90%"
     },
     "skew_25d": {
       "level": 1,
       "side": "short",
-      "note": "历史百分位 79%"
+      "note": "历史百分位 86%"
     },
     "dvol": {
-      "level": 2,
+      "level": 1,
       "side": null,
-      "note": "历史百分位 94%"
+      "note": "历史百分位 90%"
     }
   },
-  "bias_score": -25
+  "bias_score": -8
 }
