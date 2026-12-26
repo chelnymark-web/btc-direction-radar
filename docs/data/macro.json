@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-25T02:13:24+00:00",
+  "ts": "2026-12-26T02:04:57+00:00",
   "components": {
     "ndx": {
       "name": "纳指100",
@@ -70,25 +70,25 @@
       "key": "hsi",
       "name": "恒生",
       "symbol": "^HSI",
-      "value": 22593.49,
-      "dod_pct": 1.63,
-      "w5_pct": 2.9
+      "value": 22697.41,
+      "dod_pct": 0.46,
+      "w5_pct": 3.8
     },
     {
       "key": "sse",
       "name": "上证综指",
       "symbol": "000001.SS",
-      "value": 3588.92,
-      "dod_pct": 0.29,
-      "w5_pct": -0.7
+      "value": 3583.72,
+      "dod_pct": 0.14,
+      "w5_pct": -0.9
     },
     {
       "key": "n225",
       "name": "日经225",
       "symbol": "^N225",
-      "value": 60456.77,
-      "dod_pct": 0.43,
-      "w5_pct": 1.2
+      "value": 60615.39,
+      "dod_pct": 0.7,
+      "w5_pct": 1.4
     },
     {
       "key": "dax",
