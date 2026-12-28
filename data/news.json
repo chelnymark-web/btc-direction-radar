@@ -1,18 +1,49 @@
 {
-  "kind": "weekly",
-  "mode": "calendar",
-  "window_days": 7,
+  "kind": "daily",
+  "mode": "news",
   "items": [
     {
-      "date": "2026-12-30",
-      "name": "FOMC Meeting Minutes(USD·高影响)",
-      "source": "ForexFactory"
+      "source": "Cointelegraph",
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-28T01:41+00:00"
     },
     {
-      "date": "2027-01-01",
-      "name": "美国非农就业报告(常规日,以 BLS 官方为准)",
-      "source": "规则"
+      "source": "The Block",
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "published": "2026-12-27T21:20+00:00"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "How to talk to journalists: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "published": "2026-12-27T19:30+00:00"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "published": "2026-12-27T18:59+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-27T18:00+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-27T14:00+00:00"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-27T12:00+00:00"
     }
   ],
-  "generated": "2026-12-28T01:52:54+00:00"
+  "generated": "2026-12-28T01:58:21+00:00"
 }
