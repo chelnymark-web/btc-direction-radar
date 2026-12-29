@@ -1,54 +1,54 @@
 {
-  "ts": "2026-12-28T01:57:44+00:00",
-  "price": 48781.48,
-  "funding_rate": 4.18e-05,
-  "perp_basis_pct": -0.013693721469705902,
-  "funding_mean_30d": 3.137666666666667e-05,
-  "oi_btc": 806478340.0,
-  "oi_change_24h_pct": 5.938521020590335,
-  "top_ls_ratio": 0.3440860215053763,
-  "global_ls_ratio": 1.171724333522405,
-  "taker_ratio": 1.1410408237113063,
+  "ts": "2026-12-29T04:08:34+00:00",
+  "price": 49179.8,
+  "funding_rate": 7.07e-05,
+  "perp_basis_pct": -0.04107377419185187,
+  "funding_mean_30d": 3.125444444444444e-05,
+  "oi_btc": 759409938.0,
+  "oi_change_24h_pct": -6.453390167801008,
+  "top_ls_ratio": 0.3908045977011494,
+  "global_ls_ratio": 1.2057212854878225,
+  "taker_ratio": 1.8923754696072868,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 48755.63,
-  "dvol": 62.68,
-  "skew_25d": 3.8599999999999994,
-  "atm_iv_near": 59.14,
-  "near_expiry_days": 11.3,
-  "atm_iv_next": 59.99,
-  "term_slope": 0.8500000000000014,
-  "next_expiry_days": 32.3,
+  "deribit_index": 49127.28,
+  "dvol": 59.77,
+  "skew_25d": 5.659999999999997,
+  "atm_iv_near": 55.91,
+  "near_expiry_days": 10.2,
+  "atm_iv_next": 57.13,
+  "term_slope": 1.220000000000006,
+  "next_expiry_days": 31.2,
   "flags": {
     "funding_rate": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 51%"
+      "note": "历史百分位 70%"
     },
     "top_ls_ratio": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 4%"
+      "note": "历史百分位 9%"
     },
     "global_ls_ratio": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 31%"
+      "note": "历史百分位 35%"
     },
     "perp_basis_pct": {
-      "level": 2,
-      "side": "long",
-      "note": "历史百分位 98%"
+      "level": 0,
+      "side": null,
+      "note": "历史百分位 59%"
     },
     "skew_25d": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 49%"
+      "note": "历史百分位 66%"
     },
     "dvol": {
       "level": 1,
       "side": null,
-      "note": "历史百分位 88%"
+      "note": "历史百分位 87%"
     }
   },
-  "bias_score": 0
+  "bias_score": -17
 }
