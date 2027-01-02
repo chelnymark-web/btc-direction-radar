@@ -1,23 +1,23 @@
 {
-  "ts": "2027-01-01T02:30:21+00:00",
-  "price": 49229.78,
-  "funding_rate": -9.82e-05,
-  "perp_basis_pct": -0.058155856069227574,
-  "funding_mean_30d": 2.7401111111111106e-05,
-  "oi_btc": 842432536.0,
-  "oi_change_24h_pct": 5.991343488844409,
-  "top_ls_ratio": 0.6363636363636364,
-  "global_ls_ratio": 1.3730276134122288,
-  "taker_ratio": 24.663498227353443,
+  "ts": "2027-01-02T02:19:04+00:00",
+  "price": 47272.02,
+  "funding_rate": -9.54e-05,
+  "perp_basis_pct": -0.0591893471021461,
+  "funding_mean_30d": 2.488111111111111e-05,
+  "oi_btc": 804540880.0,
+  "oi_change_24h_pct": -5.256201745796537,
+  "top_ls_ratio": 0.4418604651162791,
+  "global_ls_ratio": 1.5560379918588874,
+  "taker_ratio": 2.0124703275834785,
   "deriv_source": "gate.io(备用)",
-  "deribit_index": 49184.49,
-  "dvol": 60.23,
-  "skew_25d": 2.780000000000001,
-  "atm_iv_near": 54.76,
-  "near_expiry_days": 7.2,
-  "atm_iv_next": 56.64,
-  "term_slope": 1.8800000000000026,
-  "next_expiry_days": 21.2,
+  "deribit_index": 47217.1,
+  "dvol": 63.77,
+  "skew_25d": 7.709999999999994,
+  "atm_iv_near": 61.5,
+  "near_expiry_days": 6.2,
+  "atm_iv_next": 59.77,
+  "term_slope": -1.7299999999999969,
+  "next_expiry_days": 20.2,
   "flags": {
     "funding_rate": {
       "level": 2,
@@ -26,29 +26,29 @@
     },
     "top_ls_ratio": {
       "level": 1,
-      "side": "long",
-      "note": "历史百分位 78%"
+      "side": "short",
+      "note": "历史百分位 16%"
     },
     "global_ls_ratio": {
       "level": 0,
       "side": null,
-      "note": "历史百分位 48%"
+      "note": "历史百分位 60%"
     },
     "perp_basis_pct": {
       "level": 2,
       "side": "short",
-      "note": "历史百分位 1%"
+      "note": "历史百分位 0%"
     },
     "skew_25d": {
-      "level": 0,
-      "side": null,
-      "note": "历史百分位 37%"
+      "level": 1,
+      "side": "short",
+      "note": "历史百分位 76%"
     },
     "dvol": {
       "level": 1,
       "side": null,
-      "note": "历史百分位 87%"
+      "note": "历史百分位 89%"
     }
   },
-  "bias_score": -25
+  "bias_score": -50
 }
