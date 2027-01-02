@@ -1,7 +1,7 @@
 {
-  "ts": "2027-01-02T02:19:39+00:00",
+  "ts": "2027-01-02T02:28:48+00:00",
   "source": "Yahoo BTC=F(CME 连续期货)",
-  "spot": 47272.0,
+  "spot": 47198.9,
   "history_from": "2017-12-18",
   "history_bars": 2275,
   "total_gaps": 487,
@@ -17,7 +17,7 @@
       "touched": false,
       "filled": false,
       "partial": false,
-      "dist_pct": 42.1,
+      "dist_pct": 42.4,
       "side": "上方"
     },
     {
@@ -43,7 +43,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": 59.9,
+      "dist_pct": 60.1,
       "side": "上方"
     },
     {
@@ -56,7 +56,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": 102.0,
+      "dist_pct": 102.3,
       "side": "上方"
     },
     {
@@ -69,7 +69,7 @@
       "touched": true,
       "filled": false,
       "partial": true,
-      "dist_pct": 146.2,
+      "dist_pct": 146.6,
       "side": "上方"
     }
   ]
